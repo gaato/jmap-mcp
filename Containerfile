@@ -4,7 +4,7 @@
 # `skopeo inspect --format '{{.Digest}}' docker://<image>`). To update, rerun
 # that command for the tag in the comment and replace the digest.
 # golang:1.27
-FROM --platform=$BUILDPLATFORM docker.io/library/golang:1.27@sha256:e0174e51e81218523251d85d248a90d24c3d5e81543b4f07a5d66229397db190 AS build
+FROM --platform=$BUILDPLATFORM docker.io/library/golang:1.27@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
